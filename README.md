@@ -103,4 +103,3 @@ Movie posters are used for demonstration purposes only. All rights belong to the
 
 ---
 
-Made with 💜 by Burcu Yalçın
